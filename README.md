@@ -30,10 +30,3 @@ This project is a full-stack MERN application for mini interview drills, featuri
 
 - The app uses modern UI with proper font sizes and styling for a good user experience.
 
-## Comments
-
-- Code is commented for clarity where necessary.
-
-## Contact
-
-For any issues, please reach out to the project maintainer.
